@@ -1,0 +1,6 @@
+{
+  "name": "IPTV Player Pro",
+  "description": "Professional Android IPTV streaming player with M3U/M3U8, Xtream Codes API, XMLTV EPG, Movies, Series, and Media3 ExoPlayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
